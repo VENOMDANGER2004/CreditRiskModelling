@@ -1,0 +1,29 @@
+# Credit Risk Modelling – Expected Loss Engine (PD, LGD, EAD, IFRS 9)
+# Install with: pip install -r requirements.txt
+#
+# Built and run on Google Colab with a GPU runtime.
+
+# --- Data and visualisation ---
+numpy
+pandas
+matplotlib
+seaborn
+
+# --- Modelling ---
+scikit-learn
+xgboost
+lightgbm
+catboost
+imbalanced-learn
+autogluon
+shap
+joblib
+torch
+
+# --- Dashboard ---
+streamlit
+pyngrok
+
+# --- Optional: GPU acceleration with NVIDIA RAPIDS (preinstalled on some Colab GPU runtimes) ---
+#   pip install --extra-index-url=https://pypi.nvidia.com cuml-cu12
+#   pip install cupy-cuda12x
